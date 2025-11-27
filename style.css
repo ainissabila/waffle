@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff7ea;
+}
+
+header {
+    background: #98bdd3;
+    padding: 20px;
+    text-align: center;
+    color: rgb(37, 27, 27);
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    gap: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.waffle-img {
+    width: 300px;
+    border-radius: 12px;
+}
+
+.desc h2 {
+    margin-top: 0;
+    color: #8cb1e2;
+}
+
+.btn {
+    display: inline-block;
+    background: #1c79cf;
+    color: rgb(63, 33, 55);
+    padding: 12px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #687adf;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #7d9dd8;
+    margin-top: 30px;
+}
